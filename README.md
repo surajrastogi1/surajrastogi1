@@ -30,14 +30,6 @@
 
 ---
 
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=surajrastogi1&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=surajrastogi1&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-
 
 ## 📫 Connect with Me
 <p align="left">
